@@ -1,0 +1,39 @@
+name: 申请试用 / Request a trial
+description: 申请试用激活码、AAR 和 Demo。请不要在这里留手机号，我们会通过 GitHub 回复联系方式。
+title: "[试用申请] 公司名 - 场景"
+labels: ["trial"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: 公司 / 团队
+    validations:
+      required: true
+  - type: dropdown
+    id: chip
+    attributes:
+      label: 芯片型号
+      options: [RK3568, RK3576, RK3572, 其他（请在下方说明）]
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: 安卓版本
+  - type: input
+    id: scene
+    attributes:
+      label: 使用场景
+      placeholder: 自助结算 / 打餐 / 留样 / 其他
+  - type: input
+    id: volume
+    attributes:
+      label: 预计数量（台）
+  - type: input
+    id: current
+    attributes:
+      label: 餐具情况（统一 / 不统一）
+  - type: textarea
+    id: note
+    attributes:
+      label: 其他需求
