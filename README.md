@@ -5,6 +5,8 @@
 
 [申请试用](#申请试用) ｜ [接入步骤](docs/quickstart.md) ｜ [适用与不适用](docs/fit.md)
 
+**咨询 / 试用**：电话、微信 +86 13512710618 ｜ 邮箱 sanxian.li@qq.com ｜ [扫码加微信](#扫码加微信)
+
 ---
 
 ## 解决什么问题
@@ -61,10 +63,16 @@ RecognitionResult result = sdk.recognize(jpegBytes);       // 后台线程调用
 
 | 方式 | 联系 |
 |---|---|
-| 电话 / 微信 | 13318843949 |
+| 电话 / 微信 | 13512710618 |
 | 邮箱 | sanxian.li@qq.com |
 | 官网 | [www.soya-ai.com/dish-recognition](https://www.soya-ai.com/dish-recognition/?utm_source=github&utm_medium=readme&utm_campaign=dish) |
 | GitHub | 提 [试用申请 Issue](../../issues/new?template=trial.yml)（不要在公开 Issue 里留手机号） |
+
+### 扫码加微信
+
+发几张现场照片，帮你判断能不能做。
+
+<img src="https://www.soya-ai.com/images/wechat-qr.png" width="180" alt="算芽微信二维码">
 
 ## 关于我们
 
